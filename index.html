@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wishlist de Noël</title>
+<meta name="claude:search" content="Une wishlist de Noël en collage, avec une mini marionnette au centre et des dossiers cliquables autour : mode, accessoires, tech et cocooning. On ouvre un dossier pour voir les idées cadeaux.">
+<link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ciel:#a9c8ec;--creme:#f4f2ec;--brun:#5a2f1d;--bordeaux:#7a2334;--jaune:#ffe680;--noir:#242021;--sapin:#2f5a41}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .18 0 0 0 .32 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") #f5f1e8;color:var(--noir);font:500 16px -apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;overflow-x:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--bordeaux);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{text-align:center;padding:14px 12px 0;position:relative;z-index:2}
+.lights{height:clamp(46px,9vw,86px);margin:-14px -12px 0;background:url(guirlande.webp) repeat-x center top/auto 100%}
+h1{font:400 clamp(28px,7.8vw,68px)/1.8 "Homemade Apple",cursive;color:#141112;text-shadow:0 0 2px #fff,2px 2px 0 #fff}
+.bow{width:.95em;vertical-align:middle;rotate:8deg}
+.tag{display:inline-block;background:var(--noir);color:#fff;padding:5px 14px;rotate:-1.5deg;font-weight:700;margin-top:6px}
+.tag+.tag{background:var(--creme);color:var(--noir);rotate:2deg}
+</style>
+<header>
+<div class="lights" aria-hidden="true"></div>
+<h1>Wishlist de Noël <img class="bow" src="noeud.webp" alt=""></h1>
+<span class="tag">clique sur les dossiers</span> <span class="tag">merci Père Noël</span>
+</header>
+
+<style>
+.stage{position:relative;max-width:900px;height:clamp(560px,calc(100vh - 260px),720px);margin:8px auto 0}
+.doll{position:absolute;left:50%;top:50%;translate:-50% -50%;height:94%;max-width:62%;object-fit:contain;filter:drop-shadow(0 10px 10px #0003)}
+.sun{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(560px,100%)}
+.f,.o{position:absolute;text-align:center;animation:float 5s ease-in-out infinite alternate}
+.f{width:clamp(86px,17vw,124px)}
+.ios{display:grid;grid-template-columns:repeat(3,1fr);align-content:start;gap:7%;aspect-ratio:1;padding:11%;border-radius:24%;background:#b9ad9a59;border:1px solid #fff;box-shadow:0 8px 18px #0002,inset 0 1px 2px #fff;backdrop-filter:blur(8px);transition:scale .2s}
+.ios i{display:grid;place-items:center;aspect-ratio:1;border-radius:24%;background:#fff;font:normal clamp(13px,3vw,21px)/1 system-ui,sans-serif;box-shadow:0 1px 3px #0003}
+.f:hover .ios,.o:hover{scale:1.08}
+.f span{display:block;margin-top:6px;font:600 14px -apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif}
+.o{width:clamp(46px,9vw,76px);transition:scale .2s;filter:drop-shadow(2px 0 #fff) drop-shadow(-2px 0 #fff) drop-shadow(0 2px #fff) drop-shadow(0 -2px #fff)}
+.o svg{width:100%}
+.f:hover,.o:hover,.f:focus-visible,.o:focus-visible{animation-play-state:paused}
+@keyframes float{from{transform:translateY(-6px) rotate(-2deg)}to{transform:translateY(8px) rotate(2deg)}}
+</style>
+<main class="stage">
+<svg class="sun" viewBox="-100 -100 200 200" aria-hidden="true"><defs><pattern id="noel" patternUnits="userSpaceOnUse" width="30" height="30"><rect width="30" height="30" fill="#a8232f"/><rect x="10" width="10" height="30" fill="#1f4d35" opacity=".65"/><rect y="10" width="30" height="10" fill="#1f4d35" opacity=".65"/><path d="M4 0V30M0 4H30" stroke="#f3e5d5" stroke-width="1"/><path d="M25 0V30M0 25H30" stroke="#d4a24c" stroke-width=".8"/></pattern></defs><path fill="url(#noel)" stroke="#fff" stroke-width="2" d="M0-98 10-30 55-75 30-22 96-28 34 2 92 42 24 22 45 88 5 32-22 96-16 28-72 66-30 14-97 10-32-8-80-55-20-28-38-90-6-32Z"/></svg>
+
+<img class="doll" src="poupee.webp" alt="Mini marionnette : ta tête, blouson en cuir, pull crème et jean large">
+
+<button class="f" data-k="mode" style="left:2%;top:2%"><div class="ios" aria-hidden="true"><svg viewBox="0 0 64 70" style="width:74%;rotate:-6deg;filter:drop-shadow(0 3px 3px #0004)"><g stroke="#fff" stroke-width="3" stroke-linejoin="round" fill="#a8232f"><rect x="9" y="33" width="46" height="34" rx="3"/><rect x="5" y="22" width="54" height="13" rx="3"/></g><path fill="#f3dfae" d="M27 22h10v45H27Z"/><path fill="#f3dfae" stroke="#c2953f" stroke-width="1.5" d="M32 22C20 4 8 10 13 17q5 7 19 5ZM32 22C44 4 56 10 51 17q-5 7-19 5Z"/></svg></div><span>Mode</span></button>
+<button class="f" data-k="acc" style="right:2%;top:3%;animation-delay:-1.5s"><div class="ios" aria-hidden="true"><svg viewBox="0 0 64 70" style="width:74%;rotate:6deg;filter:drop-shadow(0 3px 3px #0004)"><g stroke="#fff" stroke-width="3" stroke-linejoin="round" fill="#1f4d35"><rect x="9" y="33" width="46" height="34" rx="3"/><rect x="5" y="22" width="54" height="13" rx="3"/></g><path fill="#f3dfae" d="M27 22h10v45H27Z"/><path fill="#f3dfae" stroke="#c2953f" stroke-width="1.5" d="M32 22C20 4 8 10 13 17q5 7 19 5ZM32 22C44 4 56 10 51 17q-5 7-19 5Z"/></svg></div><span>Accessoires</span></button>
+<button class="f" data-k="tech" style="left:2%;bottom:3%;animation-delay:-3s"><div class="ios" aria-hidden="true"><svg viewBox="0 0 64 70" style="width:74%;rotate:-4deg;filter:drop-shadow(0 3px 3px #0004)"><g stroke="#fff" stroke-width="3" stroke-linejoin="round" fill="#c2953f"><rect x="9" y="33" width="46" height="34" rx="3"/><rect x="5" y="22" width="54" height="13" rx="3"/></g><path fill="#f3dfae" d="M27 22h10v45H27Z"/><path fill="#f3dfae" stroke="#c2953f" stroke-width="1.5" d="M32 22C20 4 8 10 13 17q5 7 19 5ZM32 22C44 4 56 10 51 17q-5 7-19 5Z"/></svg></div><span>Tech &amp; bureau</span></button>
+<button class="f" data-k="coco" style="right:2%;bottom:2%;animation-delay:-4s"><div class="ios" aria-hidden="true"><svg viewBox="0 0 64 70" style="width:74%;rotate:5deg;filter:drop-shadow(0 3px 3px #0004)"><g stroke="#fff" stroke-width="3" stroke-linejoin="round" fill="#6e1f31"><rect x="9" y="33" width="46" height="34" rx="3"/><rect x="5" y="22" width="54" height="13" rx="3"/></g><path fill="#f3dfae" d="M27 22h10v45H27Z"/><path fill="#f3dfae" stroke="#c2953f" stroke-width="1.5" d="M32 22C20 4 8 10 13 17q5 7 19 5ZM32 22C44 4 56 10 51 17q-5 7-19 5Z"/></svg></div><span>Cocooning</span></button>
+
+</main>
+
+<style>
+.f[data-k=mode],.f[data-k=tech]{left:max(2%,calc(50% - 290px))!important}
+.f[data-k=acc],.f[data-k=coco]{right:max(2%,calc(50% - 290px))!important}
+.f[data-k=mode],.f[data-k=acc]{top:12%!important}
+.f[data-k=tech],.f[data-k=coco]{bottom:9%!important}
+.o[style*="left:4%"]{left:max(3%,calc(50% - 285px))!important;top:43%!important}
+.o[style*="right:4%"]{right:max(3%,calc(50% - 285px))!important;top:43%!important}
+.o[style*="left:14%"]{left:max(17%,calc(50% - 215px))!important;top:55%!important}
+.o[style*="right:14%"]{right:max(17%,calc(50% - 215px))!important;top:55%!important}
+.f span{display:inline-block!important;background:#fbf7efee;padding:2px 9px;border-radius:9px}
+h1{text-shadow:0 0 3px #fff,0 0 8px #fff,0 0 14px #fff!important}
+.flake{z-index:-1}
+.f::before{content:"";position:absolute;z-index:1;top:-16px;right:-12px;width:48px;height:42px;background:url(noeud.webp) center/contain no-repeat;rotate:18deg}
+.doll{height:96%!important;max-width:64%!important}
+</style>
+<style>
+dialog{width:min(720px,94vw);max-height:88vh;margin:auto;padding:20px;border:5px solid #fff;border-radius:14px;background:var(--creme);box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#24202199}
+dialog h2{font:400 52px/1 "Pinyon Script",cursive;color:var(--brun);margin-bottom:14px}
+.x{position:sticky;top:0;float:right;background:var(--noir);color:#fff;width:34px;height:34px;border-radius:50%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.card{background:#fff;padding:12px;border-bottom:5px solid var(--jaune);display:flex;flex-direction:column;gap:6px}
+.card img{width:100%;height:220px;object-fit:cover}
+.card p{font:italic 17px/1.3 "EB Garamond",serif;flex:1}
+.card a{color:var(--bordeaux)}
+.moodt{margin:18px 0 8px}
+.flake{position:fixed;top:-20px;color:#d4a24c;pointer-events:none;animation:snow linear infinite}
+@keyframes snow{to{transform:translateY(105vh) rotate(360deg)}}
+.wishes{grid-template-columns:1fr}
+.card b{font-size:21px;line-height:1.25}
+.card p{font:500 17px/1.4 -apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif}
+.card a{font-size:14px}
+.wishes .card img{width:180px;height:auto;order:2}
+dialog h2{font:400 34px/1.8 "Homemade Apple",cursive;color:#141112}
+dialog{background:#fff;color:#000;border:0;border-radius:6px;padding:46px 18px 24px;font-family:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif}
+dialog::before{content:"";position:absolute;left:0;right:0;top:10px;height:18px;background:radial-gradient(circle,#c9c2b4 6px,#8d877b 7px,transparent 8px) 0 0/34px 18px repeat-x}
+dialog h2{font:700 26px/1.3 -apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;color:#000}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:26px 14px;padding:6px 0 14px}
+.st{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;color:#000!important;text-decoration:none;font-size:14px;line-height:1.3;rotate:-3deg}
+.st:nth-child(even){rotate:3deg;translate:0 20px}
+.st:nth-child(3n){rotate:-1deg}
+.st b{font-size:15px}
+.pic{position:relative;display:grid;place-items:center;height:140px;width:100%;margin-bottom:6px}
+.pic svg{width:100px;max-height:120px;filter:drop-shadow(3px 0 #fff) drop-shadow(-3px 0 #fff) drop-shadow(0 3px #fff) drop-shadow(0 -3px #fff) drop-shadow(0 3px 5px #0005)}
+.pic img{max-width:100%;max-height:140px;filter:drop-shadow(0 3px 5px #0005)}
+.pic::after{content:"";position:absolute;top:-4px;width:54px;height:17px;background:#d8c39a99;rotate:-7deg}
+.ios{grid-template-columns:1fr!important;place-items:center;align-content:center!important}
+.ios em{position:relative;display:grid;place-items:center;width:78%;aspect-ratio:1;background:#fff;rotate:-6deg;box-shadow:0 3px 7px #0004;font:400 clamp(22px,4.4vw,34px)/1 "Homemade Apple",cursive;color:#141112;clip-path:polygon(2% 4%,30% 0,55% 3%,80% 0,100% 5%,96% 35%,100% 65%,97% 97%,70% 100%,45% 96%,20% 100%,0 95%,4% 62%,0 34%)}
+.ios em::before{content:"";position:absolute;top:2px;width:52%;height:13%;background:#d8c39acc;rotate:5deg}
+.f:nth-of-type(even) .ios em{rotate:6deg}
+.f[data-k=mode] .ios em{background:#a8232f;color:#fff}
+.f[data-k=acc] .ios em{background:#1f4d35;color:#fff}
+.f[data-k=tech] .ios em{background:#c2953f;color:#fff}
+.f[data-k=coco] .ios em{background:#6e1f31;color:#fff}
+@media(max-width:480px){.f span{font-size:12px!important;padding:2px 5px!important}}
+</style>
+<dialog id="d" aria-labelledby="t"><button class="x" aria-label="Fermer">✕</button><h2 id="t"></h2><div id="c"></div></dialog>
+<script>
+const art={"cute": "<svg viewBox=\"0 0 100 46\" aria-hidden=\"true\"><rect width=\"100\" height=\"46\" rx=\"9\" fill=\"#d9b99b\"/><path stroke=\"#fff6ea\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-dasharray=\"1 11.5\" d=\"M9 11h83M14 23h73\"/><path stroke=\"#e8a7a1\" stroke-width=\"8\" stroke-linecap=\"round\" d=\"M30 35h40\"/><path stroke=\"#fff6ea\" stroke-width=\"8\" stroke-linecap=\"round\" d=\"M10 35h6M84 35h6\"/></svg>", "moc": "<svg viewBox=\"0 0 100 56\" aria-hidden=\"true\"><path fill=\"#1c1a1b\" d=\"M4 30Q6 12 28 14l18 8q18 0 36 6 14 4 14 14H6Z\"/><path fill=\"#3a3536\" d=\"M4 42h92v5H62l-2-3H22v4H6Z\"/><path fill=\"#4a4446\" d=\"M36 18l16 6-7 14-17-9Z\"/><path stroke=\"#1c1a1b\" stroke-width=\"3\" d=\"M36 27l8 4\"/></svg>", "top": "<svg viewBox=\"0 0 100 90\" aria-hidden=\"true\"><path fill=\"#e9dcd3\" opacity=\".85\" stroke=\"#a9948a\" stroke-width=\"1.5\" d=\"M34 6q16 12 32 0l16 8 14 66-13 4-13-44 3 46H27l3-46-13 44-13-4L18 14Z\"/></svg>", "tee": "<svg viewBox=\"0 0 100 90\" aria-hidden=\"true\"><path fill=\"#fff\" stroke=\"#999\" stroke-width=\"1.5\" d=\"M34 6q16 14 32 0l18 8 12 66-14 3-11-44v47H29V39L18 83 4 80 16 14Z\"/></svg>", "jog": "<svg viewBox=\"0 0 70 100\" aria-hidden=\"true\"><path fill=\"#a9a9ad\" d=\"M12 4h46l8 80-4 12H46L35 36 24 96H8L4 84Z\"/><path fill=\"#8c8c91\" d=\"M12 4h46l1 9H11ZM7 86h19l-2 10H8ZM44 86h19l-1 10H46Z\"/><path stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" d=\"M32 12l-3 14M38 12l3 14\"/></svg>", "bra": "<svg viewBox=\"0 0 100 70\" aria-hidden=\"true\"><g fill=\"#7a2334\"><path d=\"M8 34Q24 6 46 36v14H10ZM92 34Q76 6 54 36v14h36ZM8 48h84v10H8Z\"/></g><path stroke=\"#7a2334\" stroke-width=\"3\" fill=\"none\" d=\"M20 24 24 4M80 24 76 4M46 42h8\"/></svg>", "pince": "<svg viewBox=\"0 0 60 44\" aria-hidden=\"true\"><path fill=\"#6b3a22\" d=\"M4 14Q30-6 56 14l-4 8Q30 8 8 22Z\"/><path stroke=\"#6b3a22\" stroke-width=\"5\" stroke-linecap=\"round\" d=\"M12 20v18M22 16v18M32 14v18M42 16v18M50 20v18\"/></svg>", "photo": "<svg viewBox=\"0 0 60 44\" aria-hidden=\"true\"><rect y=\"8\" width=\"60\" height=\"36\" rx=\"6\" fill=\"#c9c9cf\"/><rect x=\"8\" width=\"18\" height=\"10\" fill=\"#777\"/><circle cx=\"32\" cy=\"26\" r=\"13\" fill=\"#242021\"/><circle cx=\"32\" cy=\"26\" r=\"6\" fill=\"#5c7fa8\"/></svg>", "clavier": "<svg viewBox=\"0 0 100 44\" aria-hidden=\"true\"><rect width=\"100\" height=\"44\" rx=\"6\" fill=\"#d9d9de\"/><path stroke=\"#fff\" stroke-width=\"7\" stroke-dasharray=\"7 3\" d=\"M6 10h89M6 21h89\"/><path stroke=\"#fff\" stroke-width=\"7\" d=\"M6 33h12M24 33h50M80 33h14\"/></svg>", "tapis": "<svg viewBox=\"0 0 100 60\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"56\" rx=\"8\" fill=\"#c6a178\"/><rect x=\"7\" y=\"7\" width=\"86\" height=\"46\" rx=\"5\" fill=\"none\" stroke=\"#f1dfc6\" stroke-dasharray=\"3 3\"/></svg>", "bouil": "<svg viewBox=\"0 0 44 60\" aria-hidden=\"true\"><path fill=\"#b3202f\" d=\"M15 2h14v12q13 4 13 18v18q0 8-8 8H10q-8 0-8-8V32q0-14 13-18Z\"/><path stroke=\"#fff\" stroke-width=\"3\" fill=\"none\" d=\"M9 34l7 6 6-6 6 6 7-6\"/></svg>", "mug": "<svg viewBox=\"0 0 60 50\" aria-hidden=\"true\"><path fill=\"#f3d9c4\" d=\"M6 10h36v28q0 10-18 10T6 38Z\"/><path fill=\"none\" stroke=\"#f3d9c4\" stroke-width=\"6\" d=\"M42 18q16 0 12 12t-14 8\"/><path fill=\"#b3202f\" d=\"M24 36 15 27q-2-9 9-4 11-5 9 4Z\"/></svg>", "smiski": "<svg viewBox=\"0 0 60 60\" aria-hidden=\"true\"><path fill=\"#e9f0c4\" stroke=\"#aab877\" stroke-width=\"1.5\" d=\"M30 4l7 17 18 2-14 12 4 19-15-10-15 10 4-19L5 23l18-2Z\"/></svg>"};
+const data={
+mode:["Mode",[
+["Tops manches longues","le lien est en cachemire, mais tout t-shirt uni basique à manches longues qui tient chaud marche aussi","https://www.intimissimi.com/fr/product/t-shirt_manches_longues_en_modal_avec_cachemire_ultra-leger_et_col_bateau-CLD28B.html?dwvar_CLD28B_Z_COL_INTD=019","top"],
+["T-shirts manches longues","rayé, contrasté ou uni, peu importe. Aussi chez Pull&Bear et Bershka","https://www.stradivarius.com/fr/tshirt-raye-a-manches-longues-l07047550?categoryId=1718528&colorId=004&pelement=549191082","p-tee.webp"],
+["Pulls","pulls chauds en laine","pull chaud laine femme","p-pull.webp"],
+["Jogging iets frans","le modèle Sid, en gris","https://www.urbanoutfitters.com/fr-fr/shop/iets-frans-sid-joggers?color=008&type=REGULAR&quantity=1","p-jog.webp"],
+["Bralettes","et sous-vêtements","bralette femme","p-bra.webp"]]],
+acc:["Accessoires",[
+["Mocassins","ceux de Stradivarius, ou les mêmes chez Bershka et Zara","https://www.stradivarius.com/fr/mocassin-fronce-similicuir-l19100970?categoryId=1020303546&colorId=040&style=60&pelement=553604064","p-moc.webp"],
+["Sac noir","grand, mon Mac doit rentrer dedans. Existe aussi en marron","https://www.stradivarius.com/fr/sac-porte-epaule-souple-l03635201?colorId=001&xs=28&pelement=511314102","p-sac.webp"],
+["Pince à cheveux","n'importe laquelle, mais assez grosse pour tenir tous mes cheveux","","p-pince.webp"]]],
+tech:["Tech & bureau",[
+["Appareil photo","le Time Lens rayé marron et rose","https://timelens.fr/","p-photo.webp"],
+["Clavier : option 1","le Magic Keyboard Apple avec Touch ID, sans pavé numérique, en AZERTY","https://www.apple.com/fr/shop/product/mxck3f/a/magic-keyboard-avec-touch-id-pour-les-mac-avec-puce-apple-usb-c-fran%C3%A7ais","clavier"],
+["Clavier : option 2","un mécanique sans fil dans ce style. Attention : le modèle du lien est en QWERTY, il me le faut en AZERTY","https://www.amazon.fr/dp/B0H29S32VD","cute"],
+["Grand tapis de souris","taille du bureau, beige ou camel","https://www.amazon.fr/dp/B0FKTJJT81","tapis"]]],
+coco:["Cocooning",[
+["Bouillotte","avec sa housse en laine brodée","bouillotte mignonne","p-bouil.webp"],
+["Smiski","la petite figurine","https://smiski.fr","p-smiski.webp"]]]};
+const d=document.getElementById('d');
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{
+const [titre,items]=data[b.dataset.k];
+document.getElementById('t').textContent=titre;
+const h='<div class="board">'+items.map(([n,t,q,s])=>`<${q?'a':'div'} class="st" ${q?`target="_blank" rel="noopener" href="${q.startsWith('http')?q:'https://www.google.com/search?tbm=shop&q='+encodeURIComponent(q)}"`:''}><span class="pic">${art[s]||`<img src="${s}" alt="">`}</span><b>${n}</b><span>${t}</span></${q?'a':'div'}>`).join('')+'</div>';
+document.getElementById('c').innerHTML=h;d.showModal();d.scrollTop=0});
+d.querySelector('.x').onclick=()=>d.close();
+d.onclick=e=>{if(e.target===d)d.close()};
+</script>
+</body>
+</html>
